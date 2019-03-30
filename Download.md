@@ -7,7 +7,7 @@ YAViewer ダウンロードページ
 Build Windows7 / VisualStudio2008<br>
 <br>
 <br>
-開発版(ver 0.02)：<br>
+開発版(ver 0.021)：<br>
 [32bit版](https://github.com/16in/YAViewer/wiki/archives/current/YAViewer.x86.zip)<br>
 [64bit版](https://github.com/16in/YAViewer/wiki/archives/current/YAViewer.x64.zip)
 
