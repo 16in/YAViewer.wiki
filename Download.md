@@ -7,8 +7,15 @@ YAViewer ダウンロードページ
 Build Windows7 / VisualStudio2008<br>
 <br>
 <br>
-開発版(ver 0.021)：<br>
+開発版(ver 0.22)：<br>
 [32bit版](https://github.com/16in/YAViewer/wiki/archives/current/YAViewer.x86.zip)<br>
 [64bit版](https://github.com/16in/YAViewer/wiki/archives/current/YAViewer.x64.zip)
 
-Build Windows10 / VisualStudio2017
+ver0.22更新内容：<br>
+クリップボードからOrinrinEditorに貼り付ける際にUnicode参照文字が問題となるため、[設定]→[クリップボードUnicode送信]を追加。<br>
+<br>
+設定するとクリップボードに[&hearts;]などの文字が[♡]などのように変換済みの文字として転送されます。<br>
+<br>
+あとver表記をReadmeと内部表記が違っていたため、ver0.2x形式に変更
+
+Build Windows10 / VisualStudio2019
